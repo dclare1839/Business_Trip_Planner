@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Business Trip Planner",
+  "description": "An AI-powered business trip planner that integrates Google Maps and Calendar data to help you organize your itinerary, find locations, and manage your schedule efficiently.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
