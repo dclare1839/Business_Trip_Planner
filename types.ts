@@ -40,8 +40,3 @@ export interface Flight {
   arrivalTime: string;
   duration: string;
 }
-
-export interface FlightSuggestion {
-  departureFlights: Flight[];
-  returnFlights: Flight[];
-}
